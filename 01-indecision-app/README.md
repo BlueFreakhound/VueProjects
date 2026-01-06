@@ -1,3 +1,10 @@
+# Deploy
+
+Para hacer deploy tenemos que hacer un "npm run build", se nos genera una carpeta llamada /dist.
+En la carpeta /Docker disponemos de un docker compose file para hacer un deploy con un contenedor de servicio web apache en version latest.
+- docker-compose up -d para generar el contenedor.
+En principio con indicar la ruta de lo que se haya exportado de la carpeta dist vale para mostrar la aplicacion.
+
 # 01-indecision-app
 
 This template should help get you started developing with Vue 3 in Vite.
